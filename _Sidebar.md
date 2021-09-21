@@ -11,7 +11,7 @@
 </details>
 
 <details>
-<summary>😎Issue</summary>
+<summary>😎 Issue</summary>
 <div markdown="1">       
 
 - [기록]()
