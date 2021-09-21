@@ -14,7 +14,7 @@
 <summary>😎 Issue</summary>
 <div markdown="1">       
 
-- [기록]()
+- [기록](https://github.com/whatsthelunchmenu/Ae-stagram-api/wiki/%EC%9D%B4%EC%8A%88-%EB%82%B4%EC%9A%A9-%EA%B8%B0%EB%A1%9D)
 
 </div>
 </details>
