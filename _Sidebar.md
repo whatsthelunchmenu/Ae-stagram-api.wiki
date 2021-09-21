@@ -2,7 +2,7 @@
 <summary>📌 Project</summary>
 <div markdown="1">       
 
-- [API 예시]()
+- [API 예시](https://github.com/whatsthelunchmenu/Ae-stagram-api/wiki/Api-URL)
 - [DB 모델링]()
 - [기능 정의]()
 - [화면 구성]()
